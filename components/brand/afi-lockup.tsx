@@ -4,15 +4,15 @@ import Link from 'next/link'
 import { cn } from '@/lib/utils'
 
 /**
- * The official AFI lockup: the emblem from `/public/logo.png` beside the
+ * The official AFI lockup: the emblem (`/public/logo-emblem.webp`) beside the
  * bilingual wordmark, matching the organisation's own logo.
  *
  * Two things here are load-bearing and easy to undo by accident.
  *
  * **The emblem box is pinned in CSS, not by the `width`/`height` props.** The
- * source is a 12142px square master. `next/image` emits those props as
+ * source is larger than its box. `next/image` emits those props as
  * presentational hints, which any class beats — so if the optimizer ever serves
- * the master instead of a resized copy, an unpinned emblem renders at full size
+ * it without a resized copy, an unpinned emblem renders at full size
  * and takes over the page. `.afi-emblem` fixes the rendered box regardless of
  * what comes back from the server.
  *
@@ -49,7 +49,7 @@ export function AfiLockup({
     >
       <Image
         className="afi-emblem"
-        src="/logo.png"
+        src="/logo-emblem.webp"
         /*
          * Decorative: the wordmark beside it already names the organisation, so
          * a screen reader announcing the logo too would read it twice. When the

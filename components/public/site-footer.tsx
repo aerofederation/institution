@@ -367,7 +367,7 @@ export default function SiteFooter() {
           <div className="afi-footer-brand flex max-w-xl flex-col gap-4">
             <div className="afi-footer-brandrow afi-nav-logo flex items-center gap-3">
               <img
-                src="/logo.png"
+                src="/logo-emblem.webp"
                 alt="Aero Federation of India"
                 className="h-11 w-11 shrink-0 rounded-full object-contain"
                 aria-hidden="true"

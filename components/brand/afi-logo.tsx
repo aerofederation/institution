@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils'
 /**
  * The official Aero Federation of India emblem mark.
  *
- * Renders the official `/logo.png` circular emblem. Pinned to a square
+ * Renders the official circular emblem (`/logo-emblem.webp`, a small copy of `/logo.png`). Pinned to a square
  * aspect ratio and circular border, scaling cleanly with `size-*` utility classes.
  */
 export function AfiMark({
@@ -21,7 +21,7 @@ export function AfiMark({
 }) {
   return (
     <Image
-      src="/logo.png"
+      src="/logo-emblem.webp"
       alt={alt}
       width={48}
       height={48}
